@@ -1,7 +1,13 @@
 # Heading 1
 
+Here is my text
+
 ## Heading 2
 
+Here is some more text
+
 ### Heading 3
+
+Here is some even MORE text
 
 Welcome to the Joshu wiki!
