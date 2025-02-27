@@ -11,3 +11,5 @@ Here is some more text
 Here is some even MORE text
 
 Welcome to the Joshu wiki!
+
+[jclint1011@gmail.com](mailto:jclint1011@gmail.com)
