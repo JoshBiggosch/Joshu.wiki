@@ -22,3 +22,5 @@ Welcome to the Joshu wiki!
 <div align="left">
 	<ahref="https://www.youtube.com/watch?v=kZIcYyWHmBM">
 		<img src="https://img.youtube.com/vi/kZIcYyWHmBM/o.jpg"
+	</a>
+</div>
