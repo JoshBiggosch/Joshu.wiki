@@ -11,9 +11,14 @@ Here is some more text
 
 ### Heading 3
 
+***
+
 Here is some even MORE text
 
 Welcome to the Joshu wiki!
 
 [jclint1011@gmail.com](mailto:jclint1011@gmail.com)
 
+<div align="left">
+	<ahref="https://www.youtube.com/watch?v=kZIcYyWHmBM">
+		<img src="https://img.youtube.com/vi/kZIcYyWHmBM/o.jpg"
